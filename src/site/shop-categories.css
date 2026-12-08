@@ -1,0 +1,64 @@
+.shopCategories{display:flex;justify-content:center;text-align:center;flex-wrap:wrap;gap:12px 28px;margin:0 0 28px;padding:18px 0 12px;border-bottom:1px solid #e5ded8}.shopCategories a{font-size:16px;font-weight:400;text-decoration:none;color:#26211d;padding:10px 0;cursor:pointer}.shopCategories a:hover,.shopCategories a[aria-current=page]{color:#ad202a}.shopCategories a:focus-visible,.shopSubcategories a:focus-visible{outline:2px solid #ad202a;outline-offset:4px}.categoryIntro{padding:10px 0 24px}.categoryIntro p{font-size:12px;letter-spacing:2px;color:#ad202a;margin:22px 0 8px}.categoryIntro h1{font-size:clamp(28px,3vw,44px);line-height:1.35;margin:0;overflow-wrap:anywhere}.categoryBack{color:#6b625b;font-size:14px;text-decoration:none}.shopSubcategories{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.shopSubcategories a{display:block;padding:12px 18px;border:1px solid #ddd6cf;color:#302b26;text-decoration:none;font-size:15px;border-radius:2px}.shopSubcategories a:hover,.shopSubcategories a[aria-current=page]{color:#ad202a;border-color:#ad202a;background:#fff8f7}.categoryEmpty{padding:40px 0;color:#756d66}.categoryPage .catalogGrid:empty{display:none}@media(max-width:600px){.shopCategories{gap:4px 18px;margin-bottom:20px}.shopCategories a{font-size:14px;min-height:44px;display:flex;align-items:center}.shopSubcategories{gap:8px}.shopSubcategories a{font-size:14px;padding:11px 13px}.categoryIntro{padding-bottom:20px}}
+.shopCategories{padding:14px 0 18px;margin:0 0 18px;border-bottom:1px solid #e5ded8}.shopCategoryLinks{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 28px;max-width:100%;background:none;border:0;border-radius:0}.shopCategoryLinks a{font-weight:400;color:#55514e}.catalog .catalogHead{border-bottom:0;padding-bottom:14px}.catalog .catalogHead h1{font-size:clamp(25.2px,2.8vw,37.8px)}@media(max-width:600px){.shopCategoryLinks{gap:4px 18px}.shopCategories{padding:8px 0 14px;margin-bottom:12px}.catalog .catalogHead h1{font-size:26.6px}}
+
+.shopHeadingRow{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:38px 0 22px;border-bottom:1px solid #e5ded8;margin-bottom:18px}.shopHeadingRow .catalogHead,.shopHeadingRow .categoryIntro{flex:0 1 auto;padding:0;border:0;min-width:0}.shopHeadingRow .shopCategories{flex:0 1 auto;justify-content:flex-end;padding:0;margin:0;border:0;min-width:0}.shopHeadingRow .shopCategoryLinks{justify-content:flex-end;gap:6px 18px}.shopHeadingRow .shopCategoryLinks a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 6px;font-size:15px;line-height:1.5;white-space:nowrap;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}.shopHeadingRow .shopCategoryLinks a:hover,.shopHeadingRow .shopCategoryLinks a[aria-current=page]{color:#ad202a;border-bottom-color:#ad202a}.shopHeadingRow .categoryIntro p{margin-top:16px}@media(max-width:1100px){.shopHeadingRow{flex-direction:column;align-items:flex-start;gap:18px}.shopHeadingRow .shopCategories{width:100%;justify-content:flex-start}.shopHeadingRow .shopCategoryLinks{justify-content:flex-start}}@media(max-width:600px){.shopHeadingRow{padding:28px 0 14px;gap:14px;margin-bottom:12px}.shopHeadingRow .shopCategoryLinks{gap:4px 14px}.shopHeadingRow .shopCategoryLinks a{font-size:14px;padding:10px 2px}}
+
+.allProductsCatalog .catalogHead p {
+  margin-bottom: 18px;
+}
+.allProductsCatalog .viewControl button {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  color: #665e58;
+}
+.allProductsCatalog .viewControl svg {
+  width: 21px;
+  height: 21px;
+}
+.allProductsCatalog .viewControl button.active {
+  color: var(--ink);
+}
+.allProductsCatalog .catalogGrid {
+  grid-template-columns: repeat(var(--catalog-view-columns, var(--cols)), minmax(0, 1fr));
+}
+.allProductsCatalog .filterPanel.open {
+  flex-wrap: wrap;
+  gap: 18px 28px;
+}
+.allProductsCatalog .catalogSearch {
+  width: min(100%, 310px);
+}
+.allProductsCatalog .catalogSearchControls {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  margin-top: 4px;
+}
+.allProductsCatalog .catalogSearchControls input {
+  width: auto;
+  flex: 1;
+  min-width: 0;
+  padding-inline: 8px;
+}
+.allProductsCatalog .catalogSearchControls button {
+  flex: none;
+  min-height: 36px;
+  border-color: var(--red);
+  background: var(--red);
+  color: #fff;
+  font-size: 12px;
+}
+
+
+.allProductsCatalog .viewControl button:focus-visible,
+.allProductsCatalog .filterPanel button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+.allProductsCatalog .catalogSearchControls button {
+  font-size: 1rem;
+  font-weight: 600;
+  min-height: 44px;
+}

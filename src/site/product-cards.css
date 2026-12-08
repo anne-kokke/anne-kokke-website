@@ -1,0 +1,47 @@
+:root{--card-ink:#171512;--card-muted:#77716b;--card-red:#b7202a}
+.akProductCard{position:relative!important;display:block!important;color:var(--card-ink)!important;text-decoration:none!important;min-width:0}
+.akProductCard>[data-card-media],.akProductCard>figure{position:relative!important;display:block!important;overflow:hidden!important;margin:0!important}
+.homeProductGrid .akProductCard>[data-card-media]{width:100%!important;height:auto!important;aspect-ratio:4/5!important;background:#f3f1ec}
+.homeProducts.best .akProductCard>[data-card-media]{background:#fff}
+.catalogGrid .akProductCard>[data-card-media]{width:100%!important;height:auto!important;aspect-ratio:3/4!important;background:#f2f0eb}
+.collectionGrid .akProductCard>figure{width:100%!important;height:auto!important;aspect-ratio:4/5!important;background:#f4f3f1}
+.akProductCard>[data-card-media]>img,.akProductCard>figure>img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;object-fit:contain!important;opacity:1!important;visibility:visible!important;transition:transform .35s ease}
+.akProductCard:hover>[data-card-media]>img,.akProductCard:hover>figure>img,.akProductCard:hover>img{transform:scale(1.018)}
+.akDiscountBadge{position:absolute;z-index:3;top:14px;left:14px;display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:28px;padding:0 10px;background:var(--card-red);color:#fff;font:700 12px/1 Arial,"Noto Sans Thai",sans-serif;letter-spacing:.04em}
+.akProductCard .akCardName{display:block!important;margin:15px 0 0!important;color:var(--card-ink)!important;font:600 16px/1.3 "Helvetica Neue",Arial,"Noto Sans Thai",sans-serif!important;letter-spacing:-.015em!important}
+.akProductCard .akCardMeta{display:block!important;margin:5px 0 0!important;color:var(--card-muted)!important;font:400 13px/1.45 "Helvetica Neue",Arial,"Noto Sans Thai",sans-serif!important}
+.akCardPrice{display:flex!important;align-items:baseline;gap:9px;flex-wrap:wrap;margin:9px 0 0!important;font-family:"Helvetica Neue",Arial,"Noto Sans Thai",sans-serif!important}
+.akCardPrice del{color:#928c86;font-size:12px;font-weight:400;text-decoration-thickness:1px}.akCardPrice strong{color:var(--card-ink);font-size:14px;font-weight:600}.akCardPrice.is-sale strong{color:var(--card-red);font-size:16px;font-weight:700}
+.homeProductGrid .akProductCard .akCardName,.recommend .akProductCard .akCardName,.collectionGrid .akProductCard .akCardName{font-size:15px!important}.catalogGrid .akProductCard .akCardName{font-size:16px!important}
+@media(max-width:720px){.akDiscountBadge{top:10px;left:10px;min-width:46px;height:25px;font-size:11px}.akProductCard .akCardName{margin-top:12px!important;font-size:15px!important}.akProductCard .akCardMeta{font-size:12px!important}.akCardPrice{gap:7px}.akCardPrice strong{font-size:13px}.akCardPrice.is-sale strong{font-size:15px}}
+.akCardSwatches {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 6px 0 8px;
+}
+.akCardSwatches > .akCardSwatch {
+  position: static;
+  display: block;
+  box-sizing: border-box;
+  width: 13px;
+  height: 13px;
+  min-height: 0;
+  flex: 0 0 13px;
+  padding: 0;
+  margin: 0;
+  border: 1px solid rgba(0, 0, 0, .14);
+  border-radius: 50%;
+  background: var(--card-swatch);
+}
+.homeProductGrid .homeCardInfo > .akCardSwatches {
+  gap: 7px !important;
+}
+@media (max-width: 720px) {
+  .akCardSwatches > .akCardSwatch {
+    width: 12px;
+    height: 12px;
+    flex-basis: 12px;
+  }
+}

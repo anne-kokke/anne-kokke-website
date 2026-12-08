@@ -1,0 +1,1 @@
+document.querySelector('.careBack').addEventListener('click',function(event){if(document.referrer && new URL(document.referrer).origin===location.origin && history.length>1){event.preventDefault();history.back();}});

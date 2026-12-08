@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Customer Reviews — Anne Kokke</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/extra.css">
+  <link rel="stylesheet" href="/brand-info.css">
+<link rel="stylesheet" href="/currency.css"><link rel="stylesheet" href="/site-search.css?v=2"><link rel="stylesheet" href="/pdp-enhancements.css">
+<link rel="stylesheet" href="/reviews.css?v=customer-collage"></head>
+<body>
+  <header>
+    <button class="hamburger" data-open-menu aria-label="เปิดเมนู"><i></i><i></i><i></i></button>
+    <a class="logo" href="/"><img src="/ak-logo.png" alt="Anne Kokke"></a>
+    <div class="tools"><a class="search" href="/search/" aria-label="ค้นหา"><i></i></a><label><span>文</span><select><option>ไทย</option></select></label></div>
+  </header>
+  <nav class="primary"></nav>
+  <main class="reviewPage" data-reviews="all">
+    <div class="reviewIntro">
+      <a class="reviewBack" data-review-back hidden></a>
+      <h1 data-review-view-title>รีวิวทั้งหมด</h1>
+    </div>
+    <div data-review-list aria-busy="true"></div>
+    <svg class="reviewGalleryFilters" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="review-gallery-sharpness" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feConvolveMatrix order="3" kernelMatrix="0 -0.12 0 -0.12 1.48 -0.12 0 -0.12 0" edgeMode="duplicate" preserveAlpha="true" />
+        </filter>
+      </defs>
+    </svg>
+    <section class="reviewMediaGallery" data-review-gallery aria-labelledby="review-gallery-title" hidden>
+      <h2 id="review-gallery-title"></h2>
+      <div class="reviewMediaGrid"></div>
+    </section>
+<section id="write-review"><h2>Write a Review</h2>
+<form>
+<label>Display name<input name="name" required maxlength="60" autocomplete="nickname"></label>
+<label>Rating<select name="rating" required><option value="">Select a rating</option><option value="5">5 ★</option><option value="4">4 ★</option><option value="3">3 ★</option><option value="2">2 ★</option><option value="1">1 ★</option></select></label>
+<label>Your review<textarea name="body" required maxlength="800" rows="5"></textarea></label>
+<fieldset class="reviewAttachments" data-review-attachments>
+  <legend data-attachment-label>แนบรูปภาพและวิดีโอ (ไม่บังคับ)</legend>
+  <div class="reviewAttachmentPicker">
+    <button type="button" data-choose-media="photo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.4"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg>
+      <span>เพิ่มรูปภาพ</span>
+    </button>
+    <button type="button" data-choose-media="video">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="3"/><path d="m16 10 5-3v10l-5-3"/></svg>
+      <span>เพิ่มวิดีโอ</span>
+    </button>
+    <input type="file" data-review-file="photo" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+    <input type="file" data-review-file="video" accept="video/mp4,video/quicktime,video/webm,.mp4,.mov,.webm" hidden>
+  </div>
+  <p class="reviewAttachmentLimits" data-attachment-limits>รูป JPG, PNG, WebP สูงสุด 5 MB · วิดีโอ MP4, MOV, WebM สูงสุด 20 MB</p>
+  <div class="reviewAttachmentFiles" data-review-files hidden></div>
+  <p data-attachment-status role="status" hidden></p>
+</fieldset>
+<button type="submit">Submit review</button><p role="status"></p>
+</form></section>
+</main>
+  <footer></footer>
+  <div class="shade" data-shade></div>
+  <aside data-drawer aria-hidden="true"><div class="drawerHead"><span>ANNE KOKKE</span><button data-close-menu aria-label="ปิดเมนู">×</button></div><div class="drawerBody"><section><a href="/women/">ผู้หญิง <b>›</b></a><a href="/men/">ผู้ชาย <b>›</b></a><a href="/shop/">สินค้าทั้งหมด <b>›</b></a><a href="/stores/">สาขาของเรา <b>›</b></a></section></div></aside>
+  <script src="/app.js"></script>
+  
+<script src="/cart-icon.js"></script><script src="/translations.js"></script><script src="/site-language.js"></script><script src="/currency.js" defer></script><script src="/site-search.js?v=2" defer></script><script src="/reviews.js?v=customer-collage" defer></script></body>
+</html>

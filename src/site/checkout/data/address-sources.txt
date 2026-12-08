@@ -1,0 +1,7 @@
+Postal locality data: GeoNames, https://www.geonames.org/
+License: https://creativecommons.org/licenses/by/4.0/
+GeoNames rows were grouped by subdivision and locality, deduplicated, and
+filtered to the countries offered in checkout. Partial codes are omitted.
+Thailand: kongvut/thai-province-data, https://github.com/kongvut/thai-province-data
+International address metadata: https://github.com/google/libaddressinput
+Subdivision fallback: ISO Codes, https://salsa.debian.org/iso-codes-team/iso-codes

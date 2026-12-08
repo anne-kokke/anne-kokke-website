@@ -1,0 +1,76 @@
+.hero.hero-brown { display: block; width: 100%; height: auto; min-height: 0; aspect-ratio: 2048 / 1136; background: #fff; }
+.hero.hero-brown a { display: flex; width: 100%; height: 100%; align-items: center; justify-content: center; }
+.hero.hero-brown a img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.mood-photo { padding: 0; background: #fff; }
+.mood-photo .mood-heading { min-height: 128px; padding: 22px 2vw 25px; }
+.mood-photo .mood-heading p { margin: 0 0 12px; font-size: 14px; letter-spacing: .07em; color: #b22028; }
+.mood-photo .mood-heading h2 { margin: 0; font: 600 clamp(38px, 3.8vw, 62px)/1.05 Arial, "Noto Sans Thai", sans-serif; letter-spacing: -.05em; }
+.mood-photo .moodGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border: 0; }
+.mood-photo .mood-card { position: relative; display: block; padding: 0; min-height: 0; height: auto; aspect-ratio: 435 / 462; border-right: 1px solid #fff; overflow: hidden; background-image: url("/shop-by-mood-reference.png"); background-repeat: no-repeat; background-size: 400% auto; background-position-y: bottom; }
+.mood-photo .mood-card:nth-child(1) { background-position-x: 0%; }
+.mood-photo .mood-card:nth-child(2) { background-position-x: 33.333%; }
+.mood-photo .mood-card:nth-child(3) { background-position-x: 66.667%; }
+.mood-photo .mood-card:nth-child(4) { background-position-x: 100%; border-right: 0; }
+.mood-photo .mood-card::before { position: absolute; z-index: 1; inset: 0; content: ""; background: var(--mood-color); opacity: 0; transition: opacity .18s ease; }
+.mood-photo .mood-card:nth-child(1) { --mood-color: #f5f6f8; --mood-ink: #171512; }
+.mood-photo .mood-card:nth-child(2) { --mood-color: #ff6065; --mood-ink: #fff; }
+.mood-photo .mood-card:nth-child(3) { --mood-color: #835947; --mood-ink: #fff; }
+.mood-photo .mood-card:nth-child(4) { --mood-color: #ffeadb; --mood-ink: #171512; }
+.mood-photo .mood-copy { position: absolute; z-index: 2; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 24px; color: var(--mood-ink); text-align: center; opacity: 0; transition: opacity .18s ease; }
+.mood-photo .mood-copy strong { font-size: clamp(18px, 2vw, 30px); line-height: 1.15; }
+.mood-photo .mood-copy span { max-width: 22ch; color: inherit; font-size: clamp(14px, 1.1vw, 18px); line-height: 1.35; }
+.mood-photo .mood-copy strong, .mood-photo .mood-copy span { transition: transform .28s ease, letter-spacing .28s ease; }
+.mood-photo .mood-card:nth-child(1) .mood-copy strong { font-family: Arial, Helvetica, sans-serif; font-weight: 800; letter-spacing: -.045em; }
+.mood-photo .mood-card:nth-child(1) .mood-copy span { font-family: "Courier New", Courier, monospace; font-size: clamp(13px, 1vw, 17px); letter-spacing: .02em; }
+.mood-photo .mood-card:nth-child(2) .mood-copy strong { font-family: Arial, Helvetica, sans-serif; font-weight: 800; letter-spacing: -.035em; }
+.mood-photo .mood-card:nth-child(2) .mood-copy span { font-family: "Arial Narrow", "Helvetica Neue", sans-serif; font-style: italic; font-weight: 700; text-transform: uppercase; letter-spacing: -.035em; }
+.mood-photo .mood-card:nth-child(3) .mood-copy strong { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: -.025em; }
+.mood-photo .mood-card:nth-child(3) .mood-copy span { font-family: Georgia, "Times New Roman", serif; font-size: clamp(14px, 1.15vw, 19px); letter-spacing: -.015em; }
+.mood-photo .mood-card:nth-child(4) .mood-copy strong { font-family: Arial, Helvetica, sans-serif; font-weight: 800; letter-spacing: -.04em; }
+.mood-photo .mood-card:nth-child(4) .mood-copy span { max-width: 25ch; font-family: "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive; font-size: clamp(16px, 1.3vw, 22px); letter-spacing: .035em; }
+.mood-photo .mood-card:hover .mood-copy strong, .mood-photo .mood-card:focus-visible .mood-copy strong { transform: translateY(-2px); }
+.mood-photo .mood-card:hover .mood-copy span, .mood-photo .mood-card:focus-visible .mood-copy span { transform: translateY(2px); }
+.mood-photo .mood-card:hover, .mood-photo .mood-card:focus-visible, .mood-photo .mood-card:active { transform: none; }
+.mood-photo .mood-card:hover::before, .mood-photo .mood-card:focus-visible::before, .mood-photo .mood-card:active::before,
+.mood-photo .mood-card:hover .mood-copy, .mood-photo .mood-card:focus-visible .mood-copy, .mood-photo .mood-card:active .mood-copy { opacity: 1; }
+.mood-photo .mood-card:focus-visible { outline: 3px solid #b22028; outline-offset: -4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.services-reference { grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid #2a2827; border-bottom: 1px solid #2a2827; }
+.services-reference article { min-width: 0; min-height: 180px; padding: 30px 2vw; display: flex; flex-direction: row; align-items: center; justify-content: flex-start; gap: 16px; border-right: 1px solid #2a2827; }
+.services-reference article:last-child { border-right: 0; }
+.services-reference .service-copy { min-width: 0; }
+.services-reference h3 { margin: 0 0 8px; font-family: inherit; font-size: clamp(13px, 1vw, 16px); font-weight: 400; letter-spacing: .04em; line-height: 1.35; }
+.services-reference p { margin: 0; color: #5f5b57; font-family: inherit; font-size: clamp(12px, .85vw, 14px); font-weight: 400; line-height: 1.5; }
+.services-reference .serviceIcon { order: -1; flex: 0 0 clamp(28px, 3vw, 48px); width: clamp(28px, 3vw, 48px); height: clamp(28px, 3vw, 48px); margin: 0; color: #b20c25; }
+.services-reference article { min-height: 120px; padding: 16px 2vw; }
+.services-reference a { text-decoration: none; }
+.services-reference a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1000px) {
+  .mood-photo .mood-heading { min-height: 110px; padding: 22px 3vw 22px; }
+  .mood-photo .moodGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mood-photo .mood-card { border-bottom: 1px solid #fff; background-position-y: bottom; }
+  .services-reference { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services-reference article { min-height: 148px; padding: 24px 3vw; border-bottom: 1px solid #2a2827; }
+  .services-reference article { min-height: 104px; padding: 14px 3vw; }
+  .services-reference article:nth-child(2) { border-right: 0; }
+  .services-reference article:nth-child(n+3) { border-bottom: 0; }
+}
+@media (max-width: 600px) {
+  .mood-photo .mood-heading { min-height: 100px; padding: 20px 18px; }
+  .mood-photo .mood-heading p { font-size: 12px; }
+  .mood-photo .mood-heading h2 { font-size: clamp(36px, 9vw, 48px); }
+  .mood-photo .moodGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero.hero-brown { height: auto; min-height: 0; aspect-ratio: 2048 / 1136; overflow: hidden; }
+  .hero.hero-brown a { flex: 1 1 100%; }
+  .mood-photo .mood-card { height: auto; }
+  .mood-photo .mood-copy { padding: 12px; }
+  .mood-photo .mood-copy strong { font-size: clamp(15px, 4.2vw, 22px); }
+  .mood-photo .mood-copy span { font-size: 12px; }
+  .services-reference { grid-template-columns: 1fr; }
+  .services-reference article { min-height: 100px; padding: 20px; border-right: 0; border-bottom: 1px solid #2a2827 !important; }
+  .services-reference article { min-height: 84px; padding: 14px 20px; }
+  .services-reference article:last-child { border-bottom: 0 !important; }
+  .services-reference h3 { font-size: 14px; }
+  .services-reference p { font-size: 12px; }
+  .services-reference .serviceIcon { flex-basis: 37px; width: 37px; height: 37px; }
+}

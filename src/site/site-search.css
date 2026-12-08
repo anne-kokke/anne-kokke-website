@@ -1,0 +1,33 @@
+.akSiteSearch {
+  width: min(600px, calc(100% - 32px));
+  max-height: 80vh;
+  padding: 0;
+  color: #171512;
+  border: 1px solid #ddd7cf;
+  background: #fff;
+}
+.akSiteSearch::backdrop { background: #17151266; }
+.akSearchBody { padding: clamp(16px, 4vw, 28px); }
+.akSearchHeading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.akSearchHeading h2 { font-size: 22px; margin: 0; }
+.akSearchHeading button { width: 44px; height: 44px; flex: none; font-size: 26px; background: #fff; border: 0; color: inherit; cursor: pointer; }
+.akSiteSearch input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #817970;
+  font: inherit;
+  font-size: 16px;
+  color: inherit;
+  background: #fff;
+}
+.akSiteSearch :focus-visible { outline: 2px solid #ad202a; outline-offset: 2px; }
+.akSiteSearch [role="status"] { margin: 16px 0 8px; font-size: 14px; color: #665e58; }
+.akSiteSearch ul { padding: 0; margin: 0; list-style: none; }
+.akSiteSearch li a { display: flex; align-items: center; min-height: 44px; border-top: 1px solid #e5ded8; text-decoration: none; color: inherit; }
+.akSiteSearch li a:hover { color: #ad202a; text-decoration: underline; }
+.akSiteSearch.akSearchPage { max-height: none; margin: 32px auto; }
+.akSiteSearch li a { flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; padding: 8px 0; }
+.akSiteSearch li a strong { font-weight: 600; }
+.akSiteSearch li a span { color: #665e58; font-size: 14px; overflow-wrap: anywhere; }
