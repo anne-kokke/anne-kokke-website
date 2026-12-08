@@ -19,3 +19,6 @@ npm run build
 ดูเฉพาะหน้าตาเว็บในเครื่องด้วย python3 -m http.server 8000 --directory dist/client แล้วเปิด http://localhost:8000/
 ระบบ API ต้องรัน Worker พร้อม ASSETS (dist/client), DB (D1) และ BUCKET (R2) และตั้งค่า secrets ผ่านโฮสต์ ใช้ dist/server เป็นโค้ดฝั่งเซิร์ฟเวอร์ ห้ามอัปโหลดเป็นไฟล์สาธารณะ
 การ build สำเร็จยืนยันเฉพาะการสร้างไฟล์ ให้ทดสอบสมาชิก Checkout การรับเงิน ใบเสร็จ และขนส่งบน staging ตามเอกสารก่อนเปิดขาย
+
+## Public handoff
+Customer review records, photos and videos are distributed separately by the store. To restore the full gallery from the authorized handoff, restore src/site/reviews.js, src/server/approved-reviews.js, src/site/reviews/media/ and src/site/review-photos/ before building. The public build runs with an empty curated review list and the customer gallery hidden.

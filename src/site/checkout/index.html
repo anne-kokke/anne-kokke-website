@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Checkout — Anne Kokke</title><link rel="stylesheet" href="/commerce.css"><link rel="stylesheet" href="/currency.css"></head>
+<body class="akCheckout">
+  <div class="checkoutMemberState" data-member-state></div><header class="commerceHeader"><a href="/checkout-login/">← ย้อนกลับ</a><a href="/" aria-label="Anne Kokke — หน้าแรก"><img src="/ak-logo.png" alt="Anne Kokke"></a><span data-bag-count>BAG (0)</span></header>
+  <main class="commerceMain checkoutPage">
+    <nav class="checkoutTrail"><a href="/cart/">ตะกร้าสินค้า</a> / ชำระเงิน</nav>
+    <header><h1>ชำระเงิน</h1></header>
+      <div class="memberOffer" data-member-offer hidden>
+        <span class="offerIcon" aria-hidden="true">%</span><div><strong>สมัครสมาชิก รับส่วนลด 10%</strong><p>รับส่วนลดจากยอดสินค้าในคำสั่งซื้อแรกโดยอัตโนมัติ</p></div>
+        <a class="primaryButton" href="/register/">สมัครสมาชิก</a>
+      </div>
+      <div class="memberOffer" data-member-applied hidden role="status">
+        <span class="offerIcon" aria-hidden="true">✓</span><div><strong>ใช้ส่วนลดสมาชิก 10% แล้ว</strong><p><span>หักส่วนลด</span> <b data-member-saving></b> <span>จากยอดสินค้าแล้ว</span></p></div>
+      </div>
+    <div class="commerceGrid">
+    <form id="checkout-order" class="checkoutForm" data-checkout-form>
+
+      <section class="formSection">
+        <div class="sectionHeading"><h2>ที่อยู่จัดส่ง</h2></div>
+        <div class="formGrid">
+          <label class="field"><span>ชื่อ</span><input required autocomplete="given-name"></label>
+          <label class="field"><span>นามสกุล</span><input required autocomplete="family-name"></label>
+          <label class="field full"><span>ประเทศ / เขตจัดส่ง</span>
+            <select name="country" autocomplete="country" required><optgroup label="ไทยและเส้นทางส่งเร่งด่วน"><option value="TH" selected>ไทย</option><option value="SG">สิงคโปร์</option><option value="MY">มาเลเซีย</option><option value="HK">ฮ่องกง</option></optgroup><!-- Thailand Post international service matrix, 1 June 2026. EU merchandise uses the updated ePacket DDP service. --><optgroup label="Thailand Post ePacket" data-epacket-destinations><option value="GR">กรีซ</option><option value="GU">กวม</option><option value="KH">กัมพูชา</option><option value="GH">กานา</option><option value="KR">เกาหลีใต้</option><option value="CI">โกตดิวัวร์</option><option value="MO">เขตปกครองพิเศษมาเก๊าแห่งสาธารณรัฐประชาชนจีน</option><option value="KZ">คาซัคสถาน</option><option value="KG">คีร์กีซสถาน</option><option value="KE">เคนยา</option><option value="CA">แคนาดา</option><option value="HR">โครเอเชีย</option><option value="CO">โคลอมเบีย</option><option value="GE">จอร์เจีย</option><option value="JO">จอร์แดน</option><option value="DJ">จิบูตี</option><option value="CN">จีน</option><option value="CZ">เช็ก</option><option value="SA">ซาอุดีอาระเบีย</option><option value="SN">เซเนกัล</option><option value="RS">เซอร์เบีย</option><option value="ZM">แซมเบีย</option><option value="CY">ไซปรัส</option><option value="JP">ญี่ปุ่น</option><option value="DK">เดนมาร์ก</option><option value="TR">ตุรกี</option><option value="TN">ตูนิเซีย</option><option value="TW">ไต้หวัน</option><option value="TZ">แทนซาเนีย</option><option value="NO">นอร์เวย์</option><option value="NZ">นิวซีแลนด์</option><option value="NL">เนเธอร์แลนด์</option><option value="NP">เนปาล</option><option value="NG">ไนจีเรีย</option><option value="BR">บราซิล</option><option value="BN">บรูไน</option><option value="BA">บอสเนียและเฮอร์เซโกวีนา</option><option value="BD">บังกลาเทศ</option><option value="BG">บัลแกเรีย</option><option value="BE">เบลเยียม</option><option value="BY">เบลารุส</option><option value="PK">ปากีสถาน</option><option value="PA">ปานามา</option><option value="PW">ปาเลา</option><option value="PR">เปอร์โตริโก</option><option value="PT">โปรตุเกส</option><option value="PL">โปแลนด์</option><option value="FR">ฝรั่งเศส</option><option value="FI">ฟินแลนด์</option><option value="PH">ฟิลิปปินส์</option><option value="BT">ภูฏาน</option><option value="MN">มองโกเลีย</option><option value="MU">มอริเชียส</option><option value="MD">มอลโดวา</option><option value="MT">มอลตา</option><option value="MV">มัลดีฟส์</option><option value="MG">มาดากัสการ์</option><option value="MX">เม็กซิโก</option><option value="MM">เมียนมา (พม่า)</option><option value="MZ">โมซัมบิก</option><option value="MA">โมร็อกโก</option><option value="FM">ไมโครนีเซีย</option><option value="DE">เยอรมนี</option><option value="RW">รวันดา</option><option value="RU">รัสเซีย</option><option value="RO">โรมาเนีย</option><option value="LU">ลักเซมเบิร์ก</option><option value="LV">ลัตเวีย</option><option value="LA">ลาว</option><option value="LT">ลิทัวเนีย</option><option value="VN">เวียดนาม</option><option value="LK">ศรีลังกา</option><option value="ES">สเปน</option><option value="SK">สโลวะเกีย</option><option value="SI">สโลวีเนีย</option><option value="CH">สวิตเซอร์แลนด์</option><option value="SE">สวีเดน</option><option value="US">สหรัฐอเมริกา</option><option value="AE">สหรัฐอาหรับเอมิเรตส์</option><option value="GB">สหราชอาณาจักร</option><option value="MP">หมู่เกาะนอร์เทิร์นมาเรียนา</option><option value="MH">หมู่เกาะมาร์แชลล์</option><option value="VI">หมู่เกาะเวอร์จินของสหรัฐอเมริกา</option><option value="AS">อเมริกันซามัว</option><option value="AU">ออสเตรเลีย</option><option value="AT">ออสเตรีย</option><option value="AZ">อาเซอร์ไบจาน</option><option value="AR">อาร์เจนตินา</option><option value="AM">อาร์เมเนีย</option><option value="IT">อิตาลี</option><option value="IN">อินเดีย</option><option value="ID">อินโดนีเซีย</option><option value="IL">อิสราเอล</option><option value="EG">อียิปต์</option><option value="UZ">อุซเบกิสถาน</option><option value="ET">เอธิโอเปีย</option><option value="EE">เอสโตเนีย</option><option value="ZA">แอฟริกาใต้</option><option value="DZ">แอลจีเรีย</option><option value="AL">แอลเบเนีย</option><option value="OM">โอมาน</option><option value="IS">ไอซ์แลนด์</option><option value="IE">ไอร์แลนด์</option><option value="HU">ฮังการี</option></optgroup></select>
+          </label>
+          <label class="field full"><span>ที่อยู่</span><textarea required autocomplete="street-address"></textarea></label>
+          <label class="field"><span>จังหวัด / รัฐ</span>
+            <select name="province" autocomplete="address-level1" required>
+              <option value="">เลือกจังหวัด</option>
+              <option value="bangkok">กรุงเทพมหานคร</option>
+              <option value="krabi">กระบี่</option>
+              <option value="kanchanaburi">กาญจนบุรี</option>
+              <option value="kalasin">กาฬสินธุ์</option>
+              <option value="kamphaeng-phet">กำแพงเพชร</option>
+              <option value="khon-kaen">ขอนแก่น</option>
+              <option value="chanthaburi">จันทบุรี</option>
+              <option value="chachoengsao">ฉะเชิงเทรา</option>
+              <option value="chonburi">ชลบุรี</option>
+              <option value="chai-nat">ชัยนาท</option>
+              <option value="chaiyaphum">ชัยภูมิ</option>
+              <option value="chumphon">ชุมพร</option>
+              <option value="chiang-rai">เชียงราย</option>
+              <option value="chiang-mai">เชียงใหม่</option>
+              <option value="trang">ตรัง</option>
+              <option value="trat">ตราด</option>
+              <option value="tak">ตาก</option>
+              <option value="nakhon-nayok">นครนายก</option>
+              <option value="nakhon-pathom">นครปฐม</option>
+              <option value="nakhon-phanom">นครพนม</option>
+              <option value="nakhon-ratchasima">นครราชสีมา</option>
+              <option value="nakhon-si-thammarat">นครศรีธรรมราช</option>
+              <option value="nakhon-sawan">นครสวรรค์</option>
+              <option value="nonthaburi">นนทบุรี</option>
+              <option value="narathiwat">นราธิวาส</option>
+              <option value="nan">น่าน</option>
+              <option value="bueng-kan">บึงกาฬ</option>
+              <option value="buriram">บุรีรัมย์</option>
+              <option value="pathum-thani">ปทุมธานี</option>
+              <option value="prachuap-khiri-khan">ประจวบคีรีขันธ์</option>
+              <option value="prachin-buri">ปราจีนบุรี</option>
+              <option value="pattani">ปัตตานี</option>
+              <option value="phra-nakhon-si-ayutthaya">พระนครศรีอยุธยา</option>
+              <option value="phayao">พะเยา</option>
+              <option value="phang-nga">พังงา</option>
+              <option value="phatthalung">พัทลุง</option>
+              <option value="phichit">พิจิตร</option>
+              <option value="phitsanulok">พิษณุโลก</option>
+              <option value="phetchaburi">เพชรบุรี</option>
+              <option value="phetchabun">เพชรบูรณ์</option>
+              <option value="phrae">แพร่</option>
+              <option value="phuket">ภูเก็ต</option>
+              <option value="maha-sarakham">มหาสารคาม</option>
+              <option value="mukdahan">มุกดาหาร</option>
+              <option value="mae-hong-son">แม่ฮ่องสอน</option>
+              <option value="yasothon">ยโสธร</option>
+              <option value="yala">ยะลา</option>
+              <option value="roi-et">ร้อยเอ็ด</option>
+              <option value="ranong">ระนอง</option>
+              <option value="rayong">ระยอง</option>
+              <option value="ratchaburi">ราชบุรี</option>
+              <option value="lopburi">ลพบุรี</option>
+              <option value="lampang">ลำปาง</option>
+              <option value="lamphun">ลำพูน</option>
+              <option value="loei">เลย</option>
+              <option value="sisaket">ศรีสะเกษ</option>
+              <option value="sakon-nakhon">สกลนคร</option>
+              <option value="songkhla">สงขลา</option>
+              <option value="satun">สตูล</option>
+              <option value="samut-prakan">สมุทรปราการ</option>
+              <option value="samut-songkhram">สมุทรสงคราม</option>
+              <option value="samut-sakhon">สมุทรสาคร</option>
+              <option value="sa-kaeo">สระแก้ว</option>
+              <option value="saraburi">สระบุรี</option>
+              <option value="sing-buri">สิงห์บุรี</option>
+              <option value="sukhothai">สุโขทัย</option>
+              <option value="suphan-buri">สุพรรณบุรี</option>
+              <option value="surat-thani">สุราษฎร์ธานี</option>
+              <option value="surin">สุรินทร์</option>
+              <option value="nong-khai">หนองคาย</option>
+              <option value="nong-bua-lam-phu">หนองบัวลำภู</option>
+              <option value="ang-thong">อ่างทอง</option>
+              <option value="amnat-charoen">อำนาจเจริญ</option>
+              <option value="udon-thani">อุดรธานี</option>
+              <option value="uttaradit">อุตรดิตถ์</option>
+              <option value="uthai-thani">อุทัยธานี</option>
+              <option value="ubon-ratchathani">อุบลราชธานี</option>
+            </select>
+          </label>
+          <label class="field" data-domestic-address><span>เขต / อำเภอ</span><input name="district" autocomplete="address-level2" list="checkout-localities" required></label>
+          <label class="field" data-domestic-address><span>แขวง / ตำบล</span><input name="subdistrict" autocomplete="address-level3" list="checkout-subdistricts" required></label>
+          <label class="field" data-international-address hidden><span>เมือง / เขต</span><input name="city" autocomplete="address-level2" list="checkout-localities" disabled></label>
+          <label class="field" data-singapore-address hidden><span>ถนน (ค้นหารหัสไปรษณีย์)</span><input name="postalStreet" list="checkout-localities" disabled></label>
+          <label class="field" data-delivery-postcode><span>รหัสไปรษณีย์</span><input name="postcode" autocomplete="postal-code" list="checkout-postcodes" required inputmode="numeric" maxlength="5"><small role="status" data-postcode-message></small></label>
+          <datalist id="checkout-localities"></datalist>
+          <datalist id="checkout-subdistricts"></datalist>
+          <datalist id="checkout-postcodes"></datalist>
+        </div>
+      </section>
+      <section class="formSection">
+        <div class="sectionHeading"><h2 id="delivery-heading">วิธีจัดส่ง</h2></div>
+        <p id="delivery-availability" class="deliveryAvailability">เลือกประเทศและจังหวัดในที่อยู่จัดส่งเพื่อดูวิธีจัดส่งที่ใช้ได้</p>
+        <div class="deliveryOptions" role="radiogroup" aria-labelledby="delivery-heading" aria-describedby="delivery-availability">
+          <label class="choiceBox"><input type="radio" name="delivery" value="standard" checked required><span><b>จัดส่งแบบมาตรฐาน</b><small>ประมาณ 2–5 วันทำการ</small></span><strong data-delivery-price>เลือกจังหวัด</strong></label>
+          <label class="choiceBox"><input type="radio" name="delivery" value="bangkok-express" disabled><span><b>จัดส่งแบบเร่งด่วน (กรุงเทพฯ และปริมณฑล)</b><small>ถึงภายใน 1 วัน</small></span><strong data-delivery-price>฿120</strong></label>
+          <label class="choiceBox"><input type="radio" name="delivery" value="international-express" disabled><span><b>จัดส่งแบบเร่งด่วน (ต่างประเทศ)</b><small>1–2 วัน</small><small>สิงคโปร์ มาเลเซีย (ทั่วประเทศ) และฮ่องกง</small></span><strong data-delivery-price>เริ่มต้น ฿250</strong></label>
+          <label class="choiceBox" data-epacket-option><input type="radio" name="delivery" value="epacket" disabled><span><b>จัดส่งประหยัดต่างประเทศ (ePacket)</b><small></small></span><strong data-delivery-price>—</strong></label>
+          <label class="choiceBox"><input type="radio" name="delivery" value="grab" disabled aria-describedby="grab-shipping-note"><span><b>จัดส่งผ่าน Grab (เฉพาะกรุงเทพฯ)</b><small>สอบถามค่าจัดส่งทาง LINE</small></span><strong>ฟรี</strong></label>
+        </div>
+        <div id="international-rate" hidden><p role="status" aria-live="polite"></p><button type="button" hidden class="editBag">ตรวจสอบค่าจัดส่งกับ Teleport</button></div>
+        <p id="grab-shipping-note" class="grabShippingNote"><strong>อยู่กรุงเทพฯ และต้องการใช้ Grab ให้เลือก “จัดส่งผ่าน Grab” (ฟรีที่หน้าเว็บ) แล้วทักแชทเพื่อคำนวณค่าจัดส่ง Grab</strong> <a href="https://lin.ee/VsaD5J8" target="_blank" rel="noopener noreferrer">LINE Official</a></p>
+      </section>
+      <section class="formSection"><div class="sectionHeading"><h2>ข้อมูลติดต่อ</h2></div><div class="formGrid"><label class="field full"><span>อีเมล</span><input required type="email" autocomplete="email" placeholder="name@email.com"></label><label class="field"><span>รหัสประเทศ</span><select name="phoneCountry" autocomplete="tel-country-code" required></select></label><label class="field"><span>เบอร์โทรศัพท์</span><input name="localPhone" required type="tel" autocomplete="tel-national" placeholder="0XX XXX XXXX"><input type="hidden" name="phone"></label></div></section>
+      <section class="formSection" id="payment">
+        <div class="sectionHeading"><h2 id="payment-heading">วิธีชำระเงิน</h2></div>
+        <div class="paymentOptions" role="radiogroup" aria-labelledby="payment-heading">
+          <div class="onlineProcessor">ชำระออนไลน์ผ่าน <img src="/checkout/omise.png" alt="Omise"></div>
+          <label class="choiceBox payChoice"><input type="radio" name="payment" value="omise_card" checked><img src="/checkout/card.png" alt=""><span><b>บัตรเครดิต / เดบิต</b></span></label>
+          <label class="choiceBox payChoice"><input type="radio" name="payment" value="omise_mobile"><img src="/checkout/bank.png" alt=""><span><b>Mobile Banking</b></span></label>
+          <label class="choiceBox payChoice"><input type="radio" name="payment" value="omise_alipay"><img src="/checkout/alipay.png" alt=""><span><b>Alipay</b></span></label>
+          <label class="choiceBox payChoice codChoice"><input type="radio" name="payment" value="cod_3pct"><img src="/checkout/cod.png" alt=""><span><b>เก็บเงินปลายทาง</b><small>ค่าธรรมเนียม 3% ของยอดสินค้าหลังหักส่วนลด</small></span><strong>+3%</strong></label>
+        </div>
+      </section>
+      <label class="consent"><input type="checkbox" required> ฉันยอมรับเงื่อนไขการสั่งซื้อและนโยบายความเป็นส่วนตัว</label><p class="previewNote">หน้าตัวอย่างสำหรับตรวจระบบ — ยังไม่มีการตัดเงินจริง</p>
+    </form>
+    <aside class="summary checkoutSummary"><h2>สรุปคำสั่งซื้อ</h2><div data-checkout-items></div><p data-member-checkout-message role="status"></p><button type="button" class="editBag" data-use-saved-address hidden>ใช้ที่อยู่จัดส่งล่าสุด</button><div class="summaryRow"><span>ยอดสินค้า</span><b data-subtotal>฿0</b></div><div class="summaryRow" data-discount-row hidden><span>ส่วนลด</span><b data-discount>−฿0</b></div><div class="summaryRow"><span>ค่าจัดส่ง</span><b data-shipping>ฟรี</b></div><p class="deliveryEstimate" data-delivery-estimate hidden></p><div class="summaryRow" data-cod-row hidden><span>ค่าธรรมเนียมเก็บเงินปลายทาง (3%)</span><b data-cod-fee></b></div><div class="summaryRow total"><span data-total-title>ยอดชำระรวม</span><b data-total aria-live="polite" aria-atomic="true">฿0</b></div><button class="primaryButton" type="button" data-open-details>ไปชำระเงิน</button><button class="primaryButton" form="checkout-order" type="submit" data-finish-order hidden>ยืนยันคำสั่งซื้อ</button><a class="editBag" href="/cart/">แก้ไขตะกร้าสินค้า</a></aside>
+  </div></main><script src="/delivery-estimate.js?v=20261205"></script><script src="/checkout/epacket-eu-rates.js"></script><script src="/checkout/epacket.js?v=20261205-2"></script><script src="/belt-sizes.js"></script><script src="/checkout/libphonenumber-max.js"></script><script src="/checkout/contact-address.js?v=20261205-3"></script><script src="/members.js?v=1"></script><script src="/commerce.js?v=final-review-1"></script>
+<script src="/cart-icon.js"></script><script src="/translations.js"></script><script src="/site-language.js"></script><script src="/currency.js" defer></script></body></html>
