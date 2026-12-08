@@ -1,0 +1,70 @@
+.brandInfo{max-width:1050px;margin:auto;padding:56px 28px 80px}.brandInfo .eyebrow{font-size:11px;letter-spacing:.2em;color:#a7232b}.brandInfo h1{font-size:clamp(28px,4vw,44px);line-height:1.35;margin:16px 0 22px}.brandInfo p{font-size:15px;line-height:1.9;color:#69615b}.brandInfo .lead{max-width:680px;font-size:18px}.brandInfo section{padding:26px 0;border-bottom:1px solid #e3dcd5;margin-bottom:20px}.brandInfo h2{font-size:24px;font-weight:500}.brandLink{display:inline-block;padding:12px 0;margin-right:24px;color:#a7232b;font-size:14px}.contactOptions{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:32px 0}.contactOptions a{display:flex;flex-direction:column;gap:12px;padding:24px 0;border-top:1px solid #e3dcd5;color:#25211e;min-width:0;text-decoration:none}.contactOptions a:hover{color:#a7232b}.contactOptions span{font-size:11px;letter-spacing:.15em;color:#847b74}.contactOptions strong{font-size:17px;font-weight:500;overflow-wrap:anywhere}.contactOptions small{font-size:13px}.contactHint{max-width:680px}@media(max-width:600px){.brandInfo{padding:34px 20px 50px}.contactOptions{grid-template-columns:1fr}.brandInfo .lead{font-size:16px}}
+.contactOptions a.contactLine{flex-direction:row;align-items:center;gap:18px;padding:24px 0;color:#252b26}.contactLineIcon{width:52px;height:52px;flex:0 0 52px;transition:color .2s}.contactOptions .contactLineCopy{display:flex;flex-direction:column;gap:6px;letter-spacing:0}.contactLineCopy strong{font-size:18px;font-weight:500;color:#25211e}.contactLineCopy small{font-size:11px;letter-spacing:.15em;color:#827b74}.contactOptions .contactLineArrow{font-size:22px;margin-left:auto;color:#827b74}.contactOptions a.contactLine:hover .contactLineIcon{color:#06a84f}.contactOptions a.contactLine:focus-visible{outline:2px solid #a7232b;outline-offset:5px}@media(max-width:600px){.contactLineIcon{width:46px;height:46px;flex-basis:46px}}
+
+.aboutStory{max-width:1200px}.storyIntro{max-width:760px;margin-bottom:48px}.aboutStory .storySample{font-size:12px;color:#96887c}.storyChapter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin:0 0 64px}.storyChapter figure{margin:0;min-width:0}.storyChapter img{display:block;width:100%;height:430px;object-fit:contain;background:#f7f5f2}.storyChapter figcaption{font-size:11px;line-height:1.6;color:#96887c;margin-top:10px}.storyChapter h2,.storyEnd h2{font-family:Georgia,serif;font-size:clamp(26px,3vw,36px);line-height:1.3;font-weight:400}.storyChapter.reverse figure{order:2}.storyChapter.reverse>div{order:1}.storyEnd{border-top:1px solid #e3dcd5;padding-top:28px}@media(max-width:700px){.storyChapter{grid-template-columns:1fr;gap:20px;margin-bottom:40px}.storyChapter img{height:auto;max-height:380px;object-fit:contain}.storyChapter.reverse figure,.storyChapter.reverse>div{order:initial}.storyIntro{margin-bottom:30px}}
+
+/* About story: independent introduction above the image/text chapters. */
+.aboutStory .storyIntro{display:block;position:static;height:auto;max-width:780px;padding:0;margin:0 0 48px;border:0;background:transparent}
+.aboutStory .storyIntro .eyebrow{margin:0 0 14px}
+.aboutStory .storyIntro h1{margin:0 0 18px;font-size:clamp(28px,3.2vw,42px);line-height:1.3;overflow-wrap:break-word}
+.aboutStory .storyIntro .lead{max-width:680px;margin:0 0 16px;line-height:1.8}
+.aboutStory .storySample{max-width:680px;margin:0;line-height:1.7}
+.aboutStory .storyChapter{gap:40px;margin-bottom:56px}
+.aboutStory .storyChapter>div{min-width:0}
+.aboutStory .storyChapter .eyebrow{margin:0 0 14px}
+.aboutStory .storyChapter h2{margin:0 0 20px;font-size:clamp(25px,2.6vw,34px);overflow-wrap:break-word}
+.aboutStory .storyChapter p:not(.eyebrow){margin:0 0 16px}
+.aboutStory .storyChapter p:last-child{margin-bottom:0}
+@media(max-width:700px){.aboutStory .storyIntro{margin-bottom:32px}.aboutStory .storyChapter{gap:22px;margin-bottom:40px}.aboutStory .storyChapter h2{margin-bottom:14px}.aboutStory .storyChapter img{width:100%;height:auto;max-height:380px}.aboutStory .storyIntro h1{font-size:30px}}
+
+/* Contact layout from the supplied reference. */
+.contactPage .contactOptions{grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:0 40px}.contactPage .contactOptions>a,.contactPage .contactDirect{padding:28px 0;min-height:126px}.contactPage .contactLineIcon{width:var(--contact-icon-size);height:var(--contact-icon-size);flex-basis:var(--contact-icon-size)}.contactPage .contactLineCopy strong{font-size:18px;font-weight:400}.contactPage .contactDirect{border-top:1px solid #e3dcd5;min-width:0}.contactPage .contactDirect a{flex-direction:row;align-items:center;gap:10px;min-height:36px;padding:4px 0;border:0}.contactPage .contactDirect a span{font-size:14px;letter-spacing:0;color:#171615;overflow-wrap:anywhere;min-width:0}.contactPage .contactDirect svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.contactPage .contactWhatsapp svg{color:#2eb864}.contactPage .contactHint{max-width:none}.contactPage .contactOptions a:focus-visible{outline:2px solid #a7232b;outline-offset:4px}@media(max-width:600px){.contactPage .contactOptions{grid-template-columns:1fr;gap:0}.contactPage .contactOptions>a,.contactPage .contactDirect{min-height:0;padding:22px 0}.contactPage .contactDirect a{padding:6px 0}}
+
+.contactPage .contactWhatsapp .whatsappLogoCrop{display:block;position:relative;width:var(--contact-icon-size);height:var(--contact-icon-size);flex:0 0 var(--contact-icon-size);overflow:hidden}.contactPage .whatsappLogoCrop img{position:absolute;max-width:none;width:214.133%;height:214.133%;left:-57.066%;top:-48.929%;display:block}
+
+.contactPage .contactDirect a.contactEmail{cursor:pointer}.contactPage .contactDirect a.contactEmail:hover span{text-decoration:underline;text-underline-offset:4px}
+
+.aboutStory .leatherStory img{height:auto;max-height:none;aspect-ratio:3/2;object-fit:cover}
+
+/* Brand history: real archive photography and readable chronological chapters. */
+.brandHistory .storyIntro{max-width:850px;margin-bottom:64px}
+.brandHistory .storyIntro h1{max-width:850px;font-weight:500;font-size:clamp(28px,3.1vw,40px);line-height:1.45}
+.brandHistory .storyIntro .lead{max-width:720px;font-size:17px;line-height:1.9}
+.brandHistory .historyChapter{gap:56px;margin-bottom:80px;align-items:center}
+.brandHistory .historyChapter img{height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;background:transparent}
+.brandHistory .historyChapter h2{font-family:inherit;font-size:clamp(23px,2.3vw,30px);line-height:1.5;font-weight:500}
+.brandHistory .historyChapter .eyebrow{font-size:12px;letter-spacing:.1em}
+.brandHistory .historyChapter p:not(.eyebrow){font-size:16px;line-height:1.95;margin-bottom:18px}
+.brandHistory .historyChapter figcaption{font-size:12px;line-height:1.7;margin-top:12px;color:#847b74}
+.brandHistory .historyChapter img[src*="brand-journey"]{max-height:610px;width:100%;object-fit:contain}
+.brandHistory .storyEnd h2{font-family:inherit;font-size:26px;font-weight:500;line-height:1.5;margin-bottom:12px}
+.brandHistory .brandLink{display:inline-flex;gap:12px;align-items:center;text-decoration:none}
+@media(max-width:700px){.brandHistory .storyIntro{margin-bottom:38px}.brandHistory .storyIntro h1{font-size:28px}.brandHistory .storyIntro .lead{font-size:16px}.brandHistory .historyChapter{gap:22px;margin-bottom:44px}.brandHistory .historyChapter>div{order:0}.brandHistory .historyChapter figure{order:1}.brandHistory .historyChapter h2{font-size:24px}.brandHistory .historyChapter p:not(.eyebrow){font-size:16px;line-height:1.9}.brandHistory .historyChapter img[src*="brand-journey"]{max-height:520px}.brandHistory .storyEnd h2{font-size:24px}}
+
+.contactPage .contactMessaging {
+  --contact-icon-size: 56px;
+  border-top: 1px solid #e3dcd5;
+  padding: 28px 0;
+  min-width: 0;
+}
+.contactPage .contactMessaging a.contactLine {
+  border: 0;
+  padding: 0;
+}
+.contactPage .contactMessaging a.contactWhatsapp {
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 4px 0;
+  border: 0;
+}
+.contactPage .contactWhatsapp span:last-child {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: #171615;
+}
+@media (max-width: 720px) {
+  .contactPage .contactMessaging { padding: 22px 0; }
+}
