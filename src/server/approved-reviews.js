@@ -1,1 +1,60 @@
-export const approvedReviews = [];
+// Keep the original text, rating, and permalink when adding an approved external review.
+// Use topics to place a curated review under the appropriate heading.
+// A matched product review also needs the model code and the corresponding product path.
+export const approvedReviews = [
+  {
+    approved: true,
+    platform: 'Google Maps',
+    sourceId: 'cmL8aQc6mmHqTv6g7',
+    sourceUrl: 'https://maps.app.goo.gl/cmL8aQc6mmHqTv6g7',
+    name: 'Asawin Saechan',
+    rating: 5,
+    body: 'ราคามีส่วนลดแล้วมีราคาต่อรองได้อีก ดีครับ สินค้าดีไซน์ได้ดี เก๋มากครับ ชอบๆ',
+    topics: ['design'],
+    photos: ['/review-photos/maps/design-1.webp', '/review-photos/maps/design-2.webp'],
+  },
+  {
+    approved: true,
+    platform: 'Google Maps',
+    sourceId: 'z6sm2y1VKL2dhjWX6',
+    sourceUrl: 'https://maps.app.goo.gl/z6sm2y1VKL2dhjWX6',
+    name: 'Thicha RODPRASERT',
+    rating: 5,
+    body: 'สินค้าคุณภาพดี สีสวย พี่พนักงานน่ารักมากๆเลยค่า',
+    topics: ['quality'],
+    photos: ['/review-photos/maps/quality-1.webp'],
+  },
+  {
+    approved: true,
+    platform: 'Google Maps',
+    sourceId: 'PHM8A6mNk9m5VktC7',
+    sourceUrl: 'https://maps.app.goo.gl/PHM8A6mNk9m5VktC7',
+    name: 'Chatchathip Thiptarangoon',
+    rating: 5,
+    body: 'แม่เหล็กติดแน่นก๊าซติดสนิทหลุดยากใช้ง่ายน้ำหนักเบาราคาไม่แพงชอบมาครับ',
+    topics: ['use'],
+    photos: ['/review-photos/maps/use-1.webp'],
+  },
+  {
+    approved: true,
+    platform: 'Google Maps',
+    sourceId: 'mKPWKeUtYzomMhXR8',
+    sourceUrl: 'https://maps.app.goo.gl/mKPWKeUtYzomMhXR8',
+    name: 'Kai Mook',
+    rating: 5,
+    body: 'พนักงานแนะนำดี น่ารักมากกค่ะ กระเป๋าน่ารักสวยหลายใบ ลองแวะมาดูกันได้นะคะ',
+    topics: ['service'],
+    photos: ['/review-photos/maps/service-1.webp', '/review-photos/maps/service-2.webp'],
+  },
+  {
+    approved: true,
+    platform: 'Google Maps',
+    sourceId: 'ueQNRGXqdnVkVWDa6',
+    sourceUrl: 'https://maps.app.goo.gl/ueQNRGXqdnVkVWDa6',
+    name: 'Sudarat Sangnark',
+    rating: 5,
+    body: 'กระเป๋าน่ารักปุ๊กปิ๊ก น้องพนักงานน่ารัก ดูแลดีมากค่า มาซื้อครั้งที่ 2 แล้ว',
+    topics: ['satisfaction'],
+    photos: ['/review-photos/maps/satisfaction-1.webp'],
+  },
+];

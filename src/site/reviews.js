@@ -207,7 +207,7 @@
 
   function initMediaGallery() {
     const gallery = root.querySelector('[data-review-gallery]');
-    if (!gallery || !gallery.hasAttribute("data-media-available")) return;
+    if (!gallery) return;
 
     const mediaPath = '/reviews/media/';
     // Frame sizes and vertical offsets from the approved collage.
